@@ -1,0 +1,3 @@
+nepse-data-api==1.0.0.3
+pandas
+pyarrow

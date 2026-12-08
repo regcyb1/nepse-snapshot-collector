@@ -1,0 +1,35 @@
+date,is_open,reason
+2026-01-11,false,Prithvi Jayanti (closed: zero upstream OHLCV sessions for every symbol; listed as NEPSE holiday on markethours.io; no official notice found — weaker provenance)
+2026-01-15,false,Maghe Sankranti (closed: zero upstream OHLCV sessions for every symbol; listed as NEPSE holiday on markethours.io; no official notice found — weaker provenance)
+2026-01-19,false,Sonam Lhosar (closed: zero upstream OHLCV sessions for every symbol; listed as NEPSE holiday on markethours.io; no official notice found — weaker provenance)
+2026-02-15,false,Maha Shivaratri (Sunday — trading day under old Sun-Thu schedule)
+2026-02-18,false,Gyalpo Lhosar
+2026-02-19,false,Prajatantra Diwas (Democracy Day)
+2026-03-02,false,Fagu Purnima (Holi)
+2026-03-04,false,House of Representatives Election
+2026-03-05,false,House of Representatives Election
+2026-03-08,false,International Women's Day (Sunday — trading day under old Sun-Thu schedule)
+2026-03-18,false,Ghode Jatra (closed: zero upstream OHLCV sessions for every symbol; listed as NEPSE holiday on markethours.io; no official notice found — weaker provenance)
+2026-04-14,false,Nepali New Year (Baisakh 1)
+2026-05-01,false,Buddha Jayanti and International Labour Day
+2026-05-28,false,Bakar Eid (Id-ul-Adha)
+2026-05-29,false,Republic Day
+2026-08-28,false,Janai Purnima (confirmed closed: ShareSansar/NEPSE weekly report)
+2026-09-04,false,Shree Krishna Janmashtami (confirmed closed)
+2026-09-08,false,Gen Z Martyrs Day public holiday (confirmed closed: Bajarko Chirfar 2026-09-08)
+2026-09-21,false,Confirmed closed (no floorsheet file; zero price/volume movement across 223 intraday snapshots)
+2026-09-25,false,Indra Jatra public holiday (confirmed closed: zero price/volume movement across 224 intraday snapshots)
+2026-10-19,false,Dashain public holiday (confirmed closed: ShareSansar notice 2026-10-17 'NEPSE to remain closed Ashwin 31 - Kartik 8'; reopened 2026-10-26 per Kathmandu Post; no upstream sessions)
+2026-10-20,false,Dashain public holiday (confirmed closed: ShareSansar notice 2026-10-17 'NEPSE to remain closed Ashwin 31 - Kartik 8'; reopened 2026-10-26 per Kathmandu Post; no upstream sessions)
+2026-10-21,false,Dashain public holiday (confirmed closed: ShareSansar notice 2026-10-17 'NEPSE to remain closed Ashwin 31 - Kartik 8'; reopened 2026-10-26 per Kathmandu Post; no upstream sessions)
+2026-10-22,false,Dashain public holiday (confirmed closed: ShareSansar notice 2026-10-17 'NEPSE to remain closed Ashwin 31 - Kartik 8'; reopened 2026-10-26 per Kathmandu Post; no upstream sessions)
+2026-10-23,false,Dashain public holiday (confirmed closed: ShareSansar notice 2026-10-17 'NEPSE to remain closed Ashwin 31 - Kartik 8'; reopened 2026-10-26 per Kathmandu Post; no upstream sessions)
+2026-11-09,false,"Tihar block (Kartik 23, Gai Puja) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
+2026-11-10,false,"Tihar (Kartik 24, Gobardhan Puja) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
+2026-11-11,false,"Tihar (Kartik 25, Bhai Tika) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
+2026-11-12,false,"Tihar block (Kartik 26, Tihar Bida) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
+2026-11-16,false,"Chhath (Kartik 30) — NEPSE closed: no session in nepse_data_api or upstream Aabishkar2/nepse-data (11-13 then 11-17); confirmed Chhath holiday by user 2026-11-19"
+2026-12-24,false,"Udhauli / Yomari Punhi (Poush 9) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
+2026-12-25,false,"Christmas (Poush 10; NEPSE also closed 2023/2024/2025-12-25 per zero upstream sessions) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
+2026-12-30,false,"Tamu Lhosar (Poush 15; NEPSE also closed 2024/2025-12-30 per zero upstream sessions) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
+2027-01-11,false,"Prithvi Jayanti (Poush 27) — Govt of Nepal MoHA 2083 BS holiday notice (Nepal Gazette 75/67, 2026-03-02; NRB list matches) via digitalsolutionnepal.com; Hamro Patro Kartik 2083 marks Kartik 23 & 26 'तिहार बिदा'; verified by Claude 2026-11-02, no NEPSE-specific notice yet"
