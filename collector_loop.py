@@ -192,6 +192,9 @@ def main(argv: list[str] | None = None) -> int:
         if reason:
             log(f"{day} closed ({reason}); nothing to collect")
             return EXIT_CLOSED
+        if datetime.now(NPT) >= at_npt(day, args.end):
+            log(f"already past {args.end} NPT (duplicate/late trigger); nothing to collect")
+            return EXIT_CLOSED
         sleep_until(at_npt(day, args.start))
 
     day_dir = args.out / day.isoformat()
