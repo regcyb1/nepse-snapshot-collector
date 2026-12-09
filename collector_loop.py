@@ -119,6 +119,9 @@ async def run_session(args, day: date, day_dir: Path) -> int:
         tick_start = time.monotonic()
         snap_ts = datetime.now(timezone.utc).isoformat(timespec="seconds")
         meta["ticks"] += 1
+        # AsyncNepse authenticates once and never refreshes; NEPSE tokens expire
+        # in ~1 min, so force a fresh token every tick (else 401 forever).
+        api.access_token = None
         try:
             status = await call(api.get_market_status)
             is_open = str((status or {}).get("isOpen", "")).upper() == "OPEN"
