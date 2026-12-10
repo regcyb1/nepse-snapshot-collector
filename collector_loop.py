@@ -177,6 +177,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--start", default="10:58", help="NPT HH:MM to begin polling")
     p.add_argument("--end", default="15:10", help="NPT HH:MM to stop")
     p.add_argument("--give-up", default="11:45", help="NPT HH:MM: exit closed if never OPEN")
+    p.add_argument("--not-before", default="09:00", help="NPT HH:MM: exit closed if started earlier")
     p.add_argument("--calendar", type=Path, default=Path("closed_days.csv"))
     p.add_argument("--test-minutes", type=int, default=0, help="run N minutes now, ignore window/status")
     args = p.parse_args(argv)
@@ -194,6 +195,11 @@ def main(argv: list[str] | None = None) -> int:
             return EXIT_CLOSED
         if datetime.now(NPT) >= at_npt(day, args.end):
             log(f"already past {args.end} NPT (duplicate/late trigger); nothing to collect")
+            return EXIT_CLOSED
+        if datetime.now(NPT) < at_npt(day, args.not_before):
+            # GitHub cron can fire many hours late (12-09's fired 00:13 NPT next day);
+            # sleeping till open would hold the concurrency slot and hit the job timeout.
+            log(f"before {args.not_before} NPT (stale/late cron); nothing to collect")
             return EXIT_CLOSED
         sleep_until(at_npt(day, args.start))
 
